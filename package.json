@@ -1,0 +1,23 @@
+{
+  "name": "ttrpg-dev",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CvetkovsAntons/custom-ttrpg.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/CvetkovsAntons/custom-ttrpg/issues"
+  },
+  "homepage": "https://github.com/CvetkovsAntons/custom-ttrpg#readme",
+  "devDependencies": {
+    "@league-of-foundry-developers/foundry-vtt-types": "github:League-of-Foundry-Developers/foundry-vtt-types#0dc287c63fb9f7488035f0137813734ad33c0b02"
+  }
+}

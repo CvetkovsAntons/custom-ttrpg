@@ -1,3 +1,4 @@
-Hooks.once("init", () => {
-  console.info("ttrpg-dev | Система загружена");
-});
+const { HandlebarsApplicationMixin } = foundry.applications.api;
+const { ActorSheetV2 } = foundry.applications.sheets;
+const { TypeDataModel } = foundry.abstract;
+const { StringField } = foundry.data.fields;
